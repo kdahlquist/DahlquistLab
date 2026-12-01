@@ -1,11 +1,11 @@
 This is where we will store data for Fall 2026.
 
 Folder “dCIN5” contains:
-G profiler cluster data
-Stem cluster raw data & visualized results 
-T-test analysis data
-Original microarray data
-Within-strain ANOVA statistical analysis of microarray data
+- G profiler cluster data
+- Stem cluster raw data & visualized results 
+- T-test analysis data
+- Original microarray data
+- Within-strain ANOVA statistical analysis of microarray data
 
 Folder “dGLN3” contains:
 Stem cluster raw data & visualized results 
